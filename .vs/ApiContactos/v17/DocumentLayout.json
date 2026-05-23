@@ -1,0 +1,103 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|c:\\users\\feliz\\source\\repos\\apicontactos\\apicontactos\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|solutionrelative:apicontactos\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|c:\\users\\feliz\\source\\repos\\apicontactos\\apicontactos\\.gitignore||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|solutionrelative:apicontactos\\.gitignore||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|c:\\users\\feliz\\source\\repos\\apicontactos\\apicontactos\\controllers\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|solutionrelative:apicontactos\\controllers\\personacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|c:\\users\\feliz\\source\\repos\\apicontactos\\apicontactos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|solutionrelative:apicontactos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|c:\\users\\feliz\\source\\repos\\apicontactos\\apicontactos\\middleware\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{29D15389-03DC-4A87-8B57-9F0D952915EE}|ApiContactos\\ApiContactos.csproj|solutionrelative:apicontactos\\middleware\\apikeymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\.gitignore",
+              "RelativeDocumentMoniker": "ApiContactos\\.gitignore",
+              "ToolTip": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\.gitignore",
+              "RelativeToolTip": "ApiContactos\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-23T01:09:10.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\.gitignore",
+              "RelativeDocumentMoniker": "ApiContactos\\.gitignore",
+              "ToolTip": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\.gitignore",
+              "RelativeToolTip": "ApiContactos\\.gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-05-23T01:08:55.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PersonaController.cs",
+              "DocumentMoniker": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\Controllers\\PersonaController.cs",
+              "RelativeDocumentMoniker": "ApiContactos\\Controllers\\PersonaController.cs",
+              "ToolTip": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\Controllers\\PersonaController.cs",
+              "RelativeToolTip": "ApiContactos\\Controllers\\PersonaController.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwCgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T00:26:19.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\Program.cs",
+              "RelativeDocumentMoniker": "ApiContactos\\Program.cs",
+              "ToolTip": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\Program.cs",
+              "RelativeToolTip": "ApiContactos\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvycAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T00:25:29.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApiKeyMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeDocumentMoniker": "ApiContactos\\Middleware\\ApiKeyMiddleware.cs",
+              "ToolTip": "C:\\Users\\feliz\\source\\repos\\ApiContactos\\ApiContactos\\Middleware\\ApiKeyMiddleware.cs",
+              "RelativeToolTip": "ApiContactos\\Middleware\\ApiKeyMiddleware.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T00:24:54.96Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
